@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-66596c15b6c9434bb03f6df781997d55
+  namespace: apps-dev
+data:
+    REQUEST_LOG_METHOD: "True"
+    REQUEST_LOG_STATUS: "True"
+    REQUEST_LOG_HEADERS: "True"
+    REQUEST_LOG_BODY: "True"
+    REQUEST_LOG_URL: "True"
+    REQUEST_LOG_RESPONSE_TIME: "True"
+    REQUEST_LOG_QUERY_PARAMS: "True"
